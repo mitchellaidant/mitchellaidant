@@ -2,10 +2,7 @@
 
 ### I build full-stack software for the real world.
 
-Full-stack software engineer at **Mujin Robotics**, shipping production **React, Python, and
-Android** warehouse-automation software that runs live for enterprise clients like
-**Procter & Gamble, PepsiCo, Walmart, and Marshalltown**. I own features end-to-end — from the
-first simulation to the on-site deploy (including 3 months on the floor in Amiens, France).
+Full-stack robotics software engineer at **Anduril Industries**, special programs.
 
 B.S. & M.S. Computer Science (AI focus), Kennesaw State &nbsp;·&nbsp; Active DoD Secret Clearance &nbsp;·&nbsp; Atlanta, GA
 
